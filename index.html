@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>My Interactive Website</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container" id="pageContainer">
+    <header>
+      <h1 id="pageTitle">My Interactive Website</h1>
+      <nav>
+        <button id="toggleThemeBtn" aria-pressed="false">Toggle Dark</button>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="intro">
+          <h2>Welcome!</h2>
+          <p>This webpage is developed for Task 1 of the Front-End Development Internship Program. It showcases fundamental HTML structure along with basic styling and interactivity. The purpose of this page is to illustrate an understanding of core web development concepts.</p>
+
+          <div class="controls" aria-label="interactive controls">
+            <input type="text" id="titleInput" placeholder="Type new page title here" />
+            <button id="changeTitleBtn">Change Title</button>
+
+            <button id="showInfoBtn">Show Info</button>
+          </div>
+
+          <div class="info" id="infoBox" style="display:none;">
+            <strong>Task 1 Checklist</strong>
+            <ul>
+              <li>HTML structure: &lt;html&gt;, &lt;head&gt;, &lt;body&gt;</li>
+              <li>Title tag present</li>
+              <li>Headings, paragraphs, and an image included</li>
+              <li>Saved and opened in browser</li>
+            </ul>
+          </div>
+        </div>
+
+        <div>
+          <img id="mainImage"
+     src="https://picsum.photos/600/400"
+     alt="Decorative photo of code on a screen" />
+
+          <p style="font-size:0.85rem; margin-top:8px;">Tip: click the image to toggle a larger view.</p>
+        </div>
+      </section>
+
+      <section class="additional" style="margin-top:20px;">
+        <h3>About this page</h3>
+        <p>This project serves as a demonstration for Front-End Development Internship Task 1. It integrates essential HTML elements and beginner-level interactivity, reflecting core competencies in building user-focused web interfaces.</p>
+      </section>
+    </main>
+
+    <footer>
+      <small>Created for Cognifyz Front-End Dev Task 1 — Interactive Basic HTML Page.</small>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
